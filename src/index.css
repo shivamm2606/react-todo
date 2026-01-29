@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+.todo-item {
+  @apply flex items-center justify-between p-4 rounded-xl min-w-0 backdrop-blur-md border border-white/40 shadow-sm hover:shadow-md transition;
+}
+body {
+ 
+  background-color: #1e1f26;
+
+  min-height: 100vh;
+  color: #e5e7eb;
+}
